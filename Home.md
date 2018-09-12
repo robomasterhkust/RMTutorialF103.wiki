@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # RMInternalF103DevBoard
 This is the repository showcasing the usage of ChibiOS on this cheap STM32F103C8T6 board equiped with a IMU, usb to serial converter and CAN bus transceiver. Implementation of common functions and peripherals used in the RoboMaster contest by our team ENTERPRIZE will be demonstrated here.
 
@@ -18,6 +17,3 @@ For the STM32 chip itself, please refer to the reference manual and the datashee
 [STM32F1 Reference manual](https://www.st.com/content/ccc/resource/technical/document/reference_manual/59/b9/ba/7f/11/af/43/d5/CD00171190.pdf/files/CD00171190.pdf/jcr:content/translations/en.CD00171190.pdf)
 
 [STM32F103x8/B Datasheet](https://www.st.com/resource/en/datasheet/cd00161566.pdf)
-=======
-Welcome to the RMTutorialF103 wiki!
->>>>>>> c00bf6f2dc9baa0b741a5fd3b62c15fcfc07c2d3
