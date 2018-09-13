@@ -11,7 +11,7 @@
 2. Check that you are in the correct "Perspective", we will only use C/C++ and Debug perspective, the adding and switching 
 perspective buttons are located at the top right corner by default.
 3. File -> Import.. -> choose "C/C++" then "Existing Code as Makefile Project"
-4. In the "Existing Code Location" session, choose _**${repo_folder}**_. Choose <none> for "Toolchain for Indexer Settings"
+4. In the "Existing Code Location" session, choose _**${repo_folder}**_. Choose "none" for "Toolchain for Indexer Settings"
 5. You can now compile the code by selecting the imported project ("RMInternalF103DevBoard") in your "Project Explorer", then click the hammer button on the top toolbar (or right click->Build Project or Ctrl-B) to build the project.
 
 ***
