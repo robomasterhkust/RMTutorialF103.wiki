@@ -15,21 +15,20 @@ perspective buttons are located at the top right corner by default.
 5. You can now compile the code by selecting the imported project ("RMInternalF103DevBoard") in your "Project Explorer", then click the hammer button on the top toolbar (or right click->Build Project or Ctrl-B) to build the project.
 
 ***
-### Flashing and Debugging with ST-LINK, these procedures require a **both the ST-LINK and board CONNECTED**
+### Flashing and Debugging with ST-LINK
+## These procedures both the ST-LINK and board CONNECTED
 #### support for ST-link flashing and debugging is configured for eclipse and VSCode, setting up for other IDEs are not stated here
 1. Import all the debug launch settings by going File-> import-> Under "Run/Debug" choose Launch configurations -> select _**${repo_folder}**_/eclipse -> check the checkbox near "eclipse" -> continue everything
 1. Open the Debug perspective 
 11. In the Project Explorer select the "RMTutorialF103"
-11. To Flash with ST-Link, connect the all the devices, run "Run"->"External Tools"->"Flash with OpenOCD with STLink"*
-11. To Debug with ST-Link, connect the all the devices, run "Run"->"External Tools"->"Debug with OpenOCD with STLink", **do this after flashing**.*
-
-\* **in some cases the ${project_loc} variable is not interpreted by eclipse well, make sure that you have selected the "RMTutorialF103" project in your project explorer before launching the External Tools **, or force such a config by going to "Run"->"External tools"-> "External tools configuration", change the ${project_loc} to _**${repo_folder}**_ in the "_Flash with OpenOCD with STLink_" and "_Debug with OpenOCD with STLink_" configurations
-
-4. (Just in case if you do not find the "debugWindows" configuration after importing under Run->Debug Configurations) Setup openocd debug in eclipse: go to Run-> Debug Configurations, create a new configuration under "GDB Hardware Debugging", input the followings:
+11. To Flash with ST-Link, connect the all the devices, run "Run"->"External Tools"->"Flash with OpenOCD with STLink"
+4. (Just in case if you do not find the "debugWindows" configuration under Run->Debug Configurations after importing)_ Setup openocd debug in eclipse: go to Run-> Debug Configurations, create a new configuration under "GDB Hardware Debugging", input the followings:_
    * Main tab-> C/C++ Application: `build\RMInternalDev.elf`
    * Debugger-> GDB Command: `arm-none-eabi-gdb`
    * Debugger-> Remote Target: `Generic TCP/IP` , `localhost` , `3333`
    * Click apply then save.  
+11. To Debug with ST-Link, connect the all the devices, run "Run"->"External Tools"->"Debug with OpenOCD with STLink", **do this after flashing**. Then click "Run"->"Debug Configurations"->"GDB Hardware Debugging"->"debugWindows"
+    * **in some cases the ${project_loc} variable is not interpreted by eclipse well, make sure that you have selected the "RMTutorialF103" project in your project explorer before launching the External Tools** _, or force such a config by going to "Run"->"External tools"-> "External tools configuration", change the ${project_loc} to _**${repo_folder}**_ in the "_Flash with OpenOCD with STLink_" and "_Debug with OpenOCD with STLink_" configurations_
 
 More about debugging will be in next page.
 
