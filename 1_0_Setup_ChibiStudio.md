@@ -1,6 +1,6 @@
 ## Windows 10
 ##### *make sure that you have java 32-bit version installed first, if not download and install the x86 setup file [here](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html)
-1. Head to https://sourceforge.net/projects/chibios/files/ChibiStudio/, download and unzip ChibiStudio_PreviewXXX.zip to your system drive's root (probably C:\\).
+1. Head to https://sourceforge.net/projects/chibios/files/ChibiStudio/, download and unzip ChibiStudio_PreviewXXX.zip to your system drive's root (probably C:\\, it not, you have to modify all the directory in the bat file).
 2. Run the provided Eclipse IDE through the "Chibi Studio GCC 7.0" shortcut.
 3. Right click on toy Project Explorer -> Import.. -> choose "C/C++" then "Existing Code as Makefile Project"
 4. In the "Existing Code Location" session, choose the folder of this repository. No need to choose for "Toolchain for Indexer Settings"
