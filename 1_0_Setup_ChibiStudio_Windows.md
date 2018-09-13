@@ -19,8 +19,8 @@ perspective buttons are located at the top right corner by default.
 ## These procedures both the ST-LINK and board CONNECTED
 #### support for ST-link flashing and debugging is configured for eclipse and VSCode, setting up for other IDEs are not stated here
 1. Import all the debug launch settings by going File-> import-> Under "Run/Debug" choose Launch configurations -> select _**${repo_folder}**_/eclipse -> check the checkbox near "eclipse" -> continue everything
-1. Open the Debug perspective 
-11. In the Project Explorer select the "RMTutorialF103"
+1. Open the Debug perspective ![](https://github.com/robomasterhkust/RMTutorialF103/blob/void/images/eclipse_perspectives.png?raw=true)
+11. In the Project Explorer select the "RMTutorialF103", you probably need to click Window->Show View->Other->General-> Project Explorer to show that in the debug perspective.
 11. To Flash with ST-Link, connect the all the devices, run "Run"->"External Tools"->"Flash with OpenOCD with STLink"
 4. (Just in case if you do not find the "debugWindows" configuration under Run->Debug Configurations after importing) _Setup openocd debug in eclipse: go to Run-> Debug Configurations, create a new configuration under "GDB Hardware Debugging", input the followings:_
    * Main tab-> C/C++ Application: `build\RMInternalDev.elf`
