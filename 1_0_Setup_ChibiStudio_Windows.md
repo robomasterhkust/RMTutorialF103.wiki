@@ -2,7 +2,7 @@
 ##### *make sure that you have java 32-bit version installed first, if not download and install the x86 setup file [here](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html)
 1. Clone or download and unzip this repository by running `git clone https://github.com/robomasterhkust/RMTutorialF103`
    - if you donot have git installed yet, download the [zip file](https://github.com/robomasterhkust/RMTutorialF103/archive/void.zip) and unzip it, [7-zip](https://www.7-zip.org/a/7z1805-x64.exe) is recommended for unzipping.
-   - From now on we will denote _**${repo_folder}**_ as the path to the downloaded/cloned repository.
+   - From now on we will denote _**${repo_folder}**_ as the path to your copy of this repository.
 
 1. install the ST-Link driver by running _**${repo_folder}**_/stlinkDriver/en.stsw-link009/dpinst_amd64.exe .
 1. Download and unzip [ChibiStudio_PreviewXXX.zip](https://sourceforge.net/projects/chibios/files/ChibiStudio/ChibiStudio_Preview20.7z/download) to your C:\\, if not, you have to modify all the directory in the _start_gcc70.bat_ file to match with your path.
