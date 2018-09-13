@@ -22,7 +22,7 @@ perspective buttons are located at the top right corner by default.
 1. Open the Debug perspective 
 11. In the Project Explorer select the "RMTutorialF103"
 11. To Flash with ST-Link, connect the all the devices, run "Run"->"External Tools"->"Flash with OpenOCD with STLink"
-4. (Just in case if you do not find the "debugWindows" configuration under Run->Debug Configurations after importing)_ Setup openocd debug in eclipse: go to Run-> Debug Configurations, create a new configuration under "GDB Hardware Debugging", input the followings:_
+4. (Just in case if you do not find the "debugWindows" configuration under Run->Debug Configurations after importing) _Setup openocd debug in eclipse: go to Run-> Debug Configurations, create a new configuration under "GDB Hardware Debugging", input the followings:_
    * Main tab-> C/C++ Application: `build\RMInternalDev.elf`
    * Debugger-> GDB Command: `arm-none-eabi-gdb`
    * Debugger-> Remote Target: `Generic TCP/IP` , `localhost` , `3333`
@@ -30,7 +30,7 @@ perspective buttons are located at the top right corner by default.
 11. To Debug with ST-Link, connect the all the devices, run "Run"->"External Tools"->"Debug with OpenOCD with STLink", **do this after flashing**. Then click "Run"->"Debug Configurations"->"GDB Hardware Debugging"->"debugWindows"
     * **in some cases the ${project_loc} variable is not interpreted by eclipse well, make sure that you have selected the "RMTutorialF103" project in your project explorer before launching the External Tools** _, or force such a config by going to "Run"->"External tools"-> "External tools configuration", change the ${project_loc} to _**${repo_folder}**_ in the "_Flash with OpenOCD with STLink_" and "_Debug with OpenOCD with STLink_" configurations_
 
-More about debugging will be in next page.
+More about debugging will be in [next page](https://github.com/robomasterhkust/RMTutorialF103/wiki/1_1_Debug_ChibiStudio).
 
 ##### * in eclipse the openocd and gdb server may still be running after finishing your work, check the "Debug" tab in the debug perspective
 ##### * you can do the setup with other IDEs or editors but these will not be covered here
