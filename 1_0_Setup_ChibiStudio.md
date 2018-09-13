@@ -6,6 +6,7 @@
 4. In the "Existing Code Location" session, choose the folder of this repository. No need to choose for "Toolchain for Indexer Settings"
 5. You can now compile the code by selecting the imported project ("RMInternalF103DevBoard") in your "Project Explorer", then click the hammer button on the top toolbar (or right click->Build Project) to build the project.
 #### support for ST-link flashing and debugging is configured for eclipse and VSCode, setting up or other debuggers are not stated here
+##### * in some cases the ${project_loc} variable is not interpreted by eclipse well, go to "Run"->"External tools"-> "External tools configuration", change the ${project_loc} to the path of your cloned repository. 
 1. Open the Debug perspective in Eclipse, located at Window->Open Perspective-> ...
 11. To Flash with ST-Link, connect the all the devices, run "Run"->"External Tools"->"Flash with OpenOCD with STLink"
 11. To Debug with ST-Link, connect the all the devices, run "Run"->"External Tools"->"Debug with OpenOCD with STLink", do this after flashing
