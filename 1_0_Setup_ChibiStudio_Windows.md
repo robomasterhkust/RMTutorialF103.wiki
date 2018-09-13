@@ -12,11 +12,12 @@
 perspective buttons are located at the top right corner by default.
 3. File -> Import.. -> choose "C/C++" then "Existing Code as Makefile Project"
 4. In the "Existing Code Location" session, choose _**${repo_folder}**_. Choose <none> for "Toolchain for Indexer Settings"
-5. You can now compile the code by selecting the imported project ("RMInternalF103DevBoard") in your "Project Explorer", then click the hammer button on the top toolbar (or right click->Build Project) to build the project.
+5. You can now compile the code by selecting the imported project ("RMInternalF103DevBoard") in your "Project Explorer", then click the hammer button on the top toolbar (or right click->Build Project or Ctrl-B) to build the project.
 
 ***
-### Flashing and Debugging with ST-LINK
+### Flashing and Debugging with ST-LINK, these procedures require a **both the ST-LINK and board CONNECTED**
 #### support for ST-link flashing and debugging is configured for eclipse and VSCode, setting up for other IDEs are not stated here
+1. Import all the debug launch settings by going File-> import-> Under "Run/Debug" choose Launch configurations -> select _**${repo_folder}**_/eclipse -> check the checkbox near "eclipse" -> continue everything
 1. Open the Debug perspective 
 11. In the Project Explorer select the "RMTutorialF103"
 11. To Flash with ST-Link, connect the all the devices, run "Run"->"External Tools"->"Flash with OpenOCD with STLink"*
@@ -24,7 +25,7 @@ perspective buttons are located at the top right corner by default.
 
 \* **in some cases the ${project_loc} variable is not interpreted by eclipse well, make sure that you have selected the "RMTutorialF103" project in your project explorer before launching the External Tools **, or force such a config by going to "Run"->"External tools"-> "External tools configuration", change the ${project_loc} to _**${repo_folder}**_ in the "_Flash with OpenOCD with STLink_" and "_Debug with OpenOCD with STLink_" configurations
 
-4. Setup openocd debug in eclipse: go to Run-> Debug Configurations, create a new configuration under "GDB Hardware Debugging", input the followings:
+4. (Just in case if you do not find the "debugWindows" configuration after importing under Run->Debug Configurations) Setup openocd debug in eclipse: go to Run-> Debug Configurations, create a new configuration under "GDB Hardware Debugging", input the followings:
    * Main tab-> C/C++ Application: `build\RMInternalDev.elf`
    * Debugger-> GDB Command: `arm-none-eabi-gdb`
    * Debugger-> Remote Target: `Generic TCP/IP` , `localhost` , `3333`
