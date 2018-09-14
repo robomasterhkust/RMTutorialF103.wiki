@@ -17,7 +17,7 @@ perspective buttons are located at the top right corner by default.
 
 ***
 ### Flashing and Debugging with ST-LINK
-## These procedures both the ST-LINK and board CONNECTED
+## Following procedures need both the ST-LINK and board CONNECTED
 #### support for ST-link flashing and debugging is configured for eclipse and VSCode, setting up for other IDEs are not stated here
 1. Import all the debug launch settings by going File-> import-> Under "Run/Debug" choose Launch configurations -> select _**${repo_folder}**_/eclipse -> check the checkbox near "eclipse" -> continue everything
 1. Open the Debug perspective
