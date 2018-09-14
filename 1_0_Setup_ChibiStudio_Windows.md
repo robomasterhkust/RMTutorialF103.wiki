@@ -10,6 +10,7 @@
 2. Upon start of eclipse, there may appear a annoying welcome screen, close it with the option to not show it next time.
 2. Check that you are in the correct "Perspective", we will only use C/C++ and Debug perspective, the adding and switching 
 perspective buttons are located at the top right corner by default.
+   *![](https://github.com/robomasterhkust/RMTutorialF103/blob/void/images/eclipse_perspectives.png?raw=true)
 3. File -> Import.. -> choose "C/C++" then "Existing Code as Makefile Project"
 4. In the "Existing Code Location" session, choose _**${repo_folder}**_. Choose "none" for "Toolchain for Indexer Settings"
 5. You can now compile the code by selecting the imported project ("RMInternalF103DevBoard") in your "Project Explorer", then click the hammer button on the top toolbar (or right click->Build Project or Ctrl-B) to build the project.
@@ -19,8 +20,8 @@ perspective buttons are located at the top right corner by default.
 ## These procedures both the ST-LINK and board CONNECTED
 #### support for ST-link flashing and debugging is configured for eclipse and VSCode, setting up for other IDEs are not stated here
 1. Import all the debug launch settings by going File-> import-> Under "Run/Debug" choose Launch configurations -> select _**${repo_folder}**_/eclipse -> check the checkbox near "eclipse" -> continue everything
-1. Open the Debug perspective ![](https://github.com/robomasterhkust/RMTutorialF103/blob/void/images/eclipse_perspectives.png?raw=true)
-11. In the Project Explorer select the "RMTutorialF103", you probably need to click Window->Show View->Other->General-> Project Explorer to show that in the debug perspective.
+1. Open the Debug perspective
+11. In the Project Explorer select the "RMTutorialF103", you probably need to click Window->Show View->Other->General-> Project Explorer to show that in the debug perspective. Remember to select your project before running any debug processes below.
 11. To Flash with ST-Link, connect the all the devices, run "Run"->"External Tools"->"Flash with OpenOCD with STLink"
 4. (Just in case if you do not find the "debugWindows" configuration under Run->Debug Configurations after importing) _Setup openocd debug in eclipse: go to Run-> Debug Configurations, create a new configuration under "GDB Hardware Debugging", input the followings:_
    * Main tab-> C/C++ Application: `build\RMInternalDev.elf`
